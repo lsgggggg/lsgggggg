@@ -10,9 +10,6 @@
   <a href="https://lsgggggg.github.io">
     <img src="https://img.shields.io/badge/Homepage-lsgggggg.github.io-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
   </a>
-  <a href="https://lsgggggg.github.io/cv-shiguang-li.pdf">
-    <img src="https://img.shields.io/badge/CV-PDF-2E7D32?style=flat-square&logo=adobeacrobatreader&logoColor=white" />
-  </a>
   <a href="mailto:lishiguang8073@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
@@ -31,8 +28,7 @@
 
 🏅 Competitions: First Prize (Beijing Division) in the National College Student Statistical Modeling Competition (team leader), **Gold Medal (Top 5% Globally)** in the WorldQuant International Quant Championship, and Honorable Mention in 2026 MCM/ICM Problem B (team leader).
 
-🔗 Personal Website (Detailed Bilingual Portfolio): https://lsgggggg.github.io  
-📄 Latest Curriculum Vitae: https://lsgggggg.github.io/cv-shiguang-li.pdf
+🔗 Personal Website (Detailed Bilingual Portfolio): https://lsgggggg.github.io
 
 ---
 
