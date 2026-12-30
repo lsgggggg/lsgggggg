@@ -3,12 +3,15 @@
 </h1>
 
 <p align="center">
-  <em>Statistics Undergrad · Deep Learning Enthusiast · Quantitative Researcher</em>
+  <em>Statistics Undergrad · Time-Series &amp; Spatiotemporal ML Researcher · Governed Data/AI Builder</em>
 </p>
 
 <p align="center">
   <a href="https://lsgggggg.github.io">
     <img src="https://img.shields.io/badge/Homepage-lsgggggg.github.io-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://lsgggggg.github.io/cv-shiguang-li.pdf">
+    <img src="https://img.shields.io/badge/CV-PDF-2E7D32?style=flat-square&logo=adobeacrobatreader&logoColor=white" />
   </a>
   <a href="mailto:lishiguang8073@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white" />
@@ -19,15 +22,17 @@
 
 ### 🧑‍💻 About Me
 
-🎓 I'm an Economic Statistics major at Beijing Technology and Business University (GPA 4.07/5.00, 90.7/100; IELTS 7.0; GRE 314; Class of 2027). My interests span statistical modeling, time-series and spatiotemporal forecasting, and data and AI systems for practical applications. Since September 2025, I have been an Undergraduate Research Assistant in Prof. Jiani Heng's group, contributing to energy and financial forecasting through literature review, method reproduction, and improvement design, with a focus on pre-trained models, retrieval-augmented forecasting, and electricity load forecasting under extreme weather. I am the first author of the **[Orion ICLR 2026 preprint](https://openreview.net/forum?id=zhqiPuLQHU)**. My distinctions include First Prize in the Beijing Division of the National College Student Statistical Modeling Competition as leader of a three-person team, a 🏅 **Gold Medal** in the WorldQuant Quantitative Investment Competition (global top 5%), an Honorable Mention in 2026 MCM/ICM Problem B as team leader, and an Outstanding Student Scholarship.
+🎓 I'm an Economic Statistics major at Beijing Technology and Business University (GPA **4.07/5.00**, **90.7/100**; IELTS **7.0**; GRE **316**, highest Quant **167**; Class of 2027). My research spans statistical modeling, time-series foundation models, spatiotemporal forecasting, conformal uncertainty quantification, and governed data/AI systems. I currently have **five research papers** spanning **ICML 2027** (`SpecCure`, first author, under review), **ESWA** (`Spicar-Risk`, first author, under review), **IJCNN 2027** (`Aquila`, first author, under review; evolved from Orion), **TMLR** (`CrestCP`, first author, under review), and **ICNPECS 2027** (second author, accepted/forthcoming). *(Manuscript PDFs and paper replication code will be released upon review/publication completion.)*
 
-💼 My experience spans five internships across research, enterprise software, consulting, banking, and energy. At the **Institute of Computing Technology, Chinese Academy of Sciences**, I worked from September to November 2026 as a **Spatiotemporal Deep Learning Research Intern** on satellite remote sensing–driven grain futures price forecasting, including multi-source data preparation, revision-aware spatiotemporal modeling, and analysis of satellite observation requirements. At **Pansoft**, I worked as a **Data & AI Solutions Development Intern | Digital Transformation Group, Digital Transformation Consulting Division** (Beijing, June–August 2026), supporting the awarded PipeChina Financial Data Governance and Productization project and developing NL2Dashboard, shared operations backlog and risk analysis, and a multi-agent bid-response generation PoC and product PRD. At **Deloitte**, I worked as a **Data Development Intern, Digital Transformation Group, Tax & Business Consulting Department**, supporting OECD Pillar Two data workflows and developing reusable Python tools for entity-name matching and Excel standardization. At **Bank of Communications**, I served as a **Credit Data Modeling Intern, Corporate Banking Department**, working on corporate credit analysis, financial due diligence, and credit scoring. At **Sinopec Engineering**, I was an **Operational Data Risk Modeling Intern, Finance Department**, supporting gross-margin benchmarking, contract-asset quality scoring, and operational risk analytics across large project portfolios.
+💼 My experience spans five internships across research, enterprise software, consulting, banking, and energy:
+- **Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)** — *Spatiotemporal Deep Learning Research Intern, Spaceborne Intelligent Computing Group* (09/2026–11/2026): Developed `Spicar-Risk` & `DualPrior-FHS` (102-parameter shared-scale output layer) for multi-week financial risk forecasting and conducted a 6-path NASA satellite deployment-boundary audit (under review at ESWA).
+- **Pansoft Co., Ltd.** — *Data & AI Solutions Development Intern, Digital Transformation Consulting Division* (06/2026–08/2026): Supported the awarded PipeChina Financial Data Governance project, designed and open-sourced **[ContractBI](https://github.com/lsgggggg/contractbi)** (governed BI workbench with explicit metric contracts, deterministic DuckDB SQL compilation, and default-deny server-side RBAC), and built an eight-stage multi-agent bid-response PoC.
+- **Deloitte Consulting** (*Data Development Intern*), **Bank of Communications** (*Credit Data Modeling Intern*), and **Sinopec Engineering** (*Operational Data Risk Modeling Intern*).
 
-⚡ I'm proficient in **Python, R, SQL, C, PyTorch, Scikit-learn, Transformers, Pandas, NumPy, MySQL, DuckDB, React/ECharts, Docker, and LaTeX**. I build end-to-end data and AI pipelines spanning data cleaning, feature engineering, model development, governed semantic layers, permission-aware deterministic querying, structured LLM outputs, automated evaluation, and visual delivery. My recent systems work includes a governed natural-language-to-dashboard pipeline covering five business domains and six fact models, an eight-stage multi-agent proposal-generation workflow with auditable quality gates, and open-source Python/Flask tools such as **NameLink**, **Excel-Standardizer**, and **ExcelTranslator-Pro**. I also designed an AI-agent pipeline for IELTS writing review, progressive revision, learning-page generation, and GitHub Pages deployment.
+🏅 Competitions: First Prize (Beijing Division) in the National College Student Statistical Modeling Competition (team leader), **Gold Medal (Top 5% Globally)** in the WorldQuant International Quant Championship, and Honorable Mention in 2026 MCM/ICM Problem B (team leader).
 
-🔥 I'm driven by curiosity and by the challenge of turning complex, ambiguous problems into clear data definitions, model architectures, executable pipelines, product specifications, and testable deliverables. My interests lie at the intersection of statistical modeling, AI-system design, data-product architecture, quantitative research, and industry decision-making, with an emphasis on combining technical depth with measurable real-world value.
-
-🔗 Personal Website: https://lsgggggg.github.io
+🔗 Personal Website (Detailed Bilingual Portfolio): https://lsgggggg.github.io  
+📄 Latest Curriculum Vitae: https://lsgggggg.github.io/cv-shiguang-li.pdf
 
 ---
 
@@ -51,13 +56,16 @@
 
 ---
 
-### 📌 Featured Projects
+### 📌 Featured Open-Source Projects & Research Highlights
 
-| Project | Description |
+| Project / Research | Description |
 |---------|-------------|
-| 🧠 [**Orion**](https://github.com/lsgggggg/Orion) | First-author research on spatiotemporal forecasting and directed predictive dependencies; ICLR 2026 preprint |
-| 📊 [**NL2Dashboard**](https://lsgggggg.github.io/#internship) | Natural-language dashboard prototype with constrained LLM requirements, deterministic permissions and SQL, React/ECharts rendering, and evaluation on synthetic business data |
-| 🤖 [**Multi-Agent Proposal Generation**](https://lsgggggg.github.io/#internship) | Eight-stage bid-response generation PoC with 29 auditable units, factual placeholders, compliance and diagram checks, final human review, and a product PRD |
+| 📊 [**ContractBI**](https://github.com/lsgggggg/contractbi) | Open-source local governed BI workbench: explicit metric contracts, zero LLM-authored production SQL (`sqlglot` AST + read-only DuckDB), server-side `default=deny` RBAC, honest missing-data semantics, and React 19 / ECharts 6.1 zoomable board |
+| 🔬 [**SpecCure**](https://lsgggggg.github.io/#publication) | First-author manuscript (ICML 2027, under review): diagnosing Spectral Resonance Combs in TSFMs and zero-real-data weight-level curing at zero inference overhead |
+| 📈 [**Spicar-Risk & DualPrior-FHS**](https://lsgggggg.github.io/#publication) | First-author manuscript (ESWA, under review): 102-parameter dual-prior neural FHS output layer for multi-week financial risk forecasting & 6-path NASA satellite audit |
+| 🧠 [**Aquila (formerly Orion)**](https://lsgggggg.github.io/#publication) | First-author manuscript (IJCNN 2027, under review): multi-period fusion & regime-routed directed graph attention for spatiotemporal traffic forecasting |
+| ⚡ [**CrestCP**](https://lsgggggg.github.io/#publication) | First-author manuscript (TMLR, under review): joint running-maximum envelopes for conformal first-passage-time warning in `O(KH)` closed form |
+| 🛒 [**Promotion Intervals & Gross Profit**](https://lsgggggg.github.io/#publication) | Second-author paper (ICNPECS 2027, accepted/forthcoming): DML & policy learning on Dominick's retail scanner data |
 | 🌐 [**ExcelTranslator-Pro**](https://github.com/lsgggggg/ExcelTranslator-Pro) | Multi-language Excel translator with five translation engines and formatting preservation |
 | 🔗 [**NameLink**](https://github.com/lsgggggg/NameLink) | Intelligent company-name matching system developed from enterprise entity-resolution needs |
 | 🧹 [**Excel-Standardizer**](https://github.com/lsgggggg/Excel-Standardizer) | Controlled Excel data-cleaning tool with safe, reusable standardization workflows |
